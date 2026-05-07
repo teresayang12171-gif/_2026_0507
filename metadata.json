@@ -1,0 +1,6 @@
+{
+  "name": "兩班-比賽雙計時器",
+  "description": "同時為兩組隊伍設置的獨立計時器，支持開始、暫停與重設功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
