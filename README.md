@@ -39,7 +39,3 @@
    ```bash
    npm run dev
    ```
-
-## 🔗 相關連結
-
-- **AI Studio 應用程式**：[點此查看](https://ai.studio/apps/5121ce48-432c-402f-803f-ec7d841146fa)
